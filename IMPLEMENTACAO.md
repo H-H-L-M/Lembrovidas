@@ -1,4 +1,4 @@
-# Clareia
+# Lembrovidas
 
 Aplicativo web próprio inspirado nos fluxos observados do Recordo Android (pacote `app.recordo.adhd`). Não usa a marca, os recursos gráficos, o código ou o backend do Recordo. Nenhum registro pessoal do celular foi importado.
 

@@ -4,7 +4,7 @@ export type Message = {id:string;role:'user'|'assistant';text:string;created:str
 export type Automation = {id:string;name:string;type:'rollover'|'plan'|'start';time:string;days:number[];enabled:boolean;lastRun:string};
 export type Settings = {persona:string;difficulties:string[];context:string;memories:string[];sleepStart:string;sleepEnd:string;reminder:number;notifications:boolean;theme:string};
 export type Data = {items:Item[];projects:Project[];messages:Message[];automations:Automation[];settings:Settings;focusMinutes:number};
-export const colors=['#668367','#6f86b3','#b77b5e','#a47cb1','#c49e4d','#5f9b97','#bd778a','#8e8b76','#8675bb','#6d98ad'];
+export const colors=['#668367','#956fb3','#b77b5e','#a47cb1','#c49e4d','#5f9b97','#bd778a','#8e8b76','#9c75bb','#916dad'];
 export const today=()=>localDay(new Date());
 export function localDay(d:Date){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 export function addDays(day:string,n:number){const d=new Date((day||today())+'T12:00:00');d.setDate(d.getDate()+n);return localDay(d)}
